@@ -5,6 +5,13 @@ layout: single
 exclude: true
 ---
 
+{{<notebox>}}**Note:** Using Codemagic with an AI agent? Install the [Codemagic skills](https://github.com/codemagic-ci-cd/codemagic-skills/tree/main/plugins/codemagic-ci-cd) to help your agent set up Codemagic builds:
+
+```bash
+npx skills add codemagic-ci-cd/codemagic-skills/plugins/codemagic-ci-cd -y
+```
+{{</notebox>}}
+
 <div class="links-group-wrap">
 {{<links-group title="CI/CD Quick starts">}}
 How to get started with Codemagic 
